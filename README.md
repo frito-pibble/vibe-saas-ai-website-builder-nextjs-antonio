@@ -47,6 +47,7 @@ src/
 ## ⚡ Getting Started
 
 1. **Install dependencies**
+
    ```bash
    npm install
    ```
@@ -55,14 +56,25 @@ src/
    Create a `.env` file with your configuration
 
 3. **Set up the database**
+
    ```bash
    npx prisma db push
    ```
 
 4. **Run the development server**
+
+   ```bash
+   npx inngest-cli@latest dev
+   ```
+
    ```bash
    npm run dev
    ```
+
+   ```bash
+   npx prisma studio
+   ```
+
    Open [http://localhost:3000](http://localhost:3000) with your browser.
 
 ## 📦 Notable Dependencies
@@ -115,4 +127,3 @@ CLERK_SECRET_KEY=
 3. Commit your changes (`git commit -m 'Add amazing feature'`)
 4. Push to your branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
-
